@@ -14,7 +14,7 @@ setup(
     python_requires     = '<3',
     name                = 'botbond',
     version             = version,
-    description         = 'botbond',
+    description         = 'Relay messages between Slack and HipChat rooms',
     author              = 'Adrien Delle Cave',
     author_email        = 'pypi@doowan.net',
     license             = 'License GPL-2',
