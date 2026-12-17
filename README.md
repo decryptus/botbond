@@ -2,7 +2,7 @@
 
 This version requires Python 2 and is not compatible with Python 3. Python 2 is
 end-of-life; a Python 3 port is planned, not yet available. See the
-[porting plan](docs/python3-port.md) for progress and validation criteria.
+[porting plan](https://github.com/decryptus/botbond/blob/master/docs/python3-port.md) for progress and validation criteria.
 
 botbond is a daemon that relays messages between Slack and HipChat rooms.
 
